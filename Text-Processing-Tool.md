@@ -23,7 +23,7 @@ The system would retrieve design patterns parameters from semantic Mediawiki
 # System Components
 This system is a combination of different components where each component serving a specific function, system components could be processes, software, hardware, or any other part that helps to built different features of this system. Below is the high level details of different components:
 
-![System components](https://imgur.com/a/JAUdf)
+![System components](https://imgur.com/a/JAUdf.jpg)
 
 **Data**
 Data could be any information or input into a system, it also represents the output and the results given by the system after performing different processes on the data being input to the system.
