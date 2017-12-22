@@ -71,7 +71,7 @@ TextRazor is the natural language processing API. It used in this thesis to perf
 
 Relational database design was created beforehand that also refers or support to create a relational data model that ascertain the data would be stored in the database and define the relationships among different data/database segments. Later this model was used to create data definition language (DDL), it also provided all the logical and physical design choices and storage parameters those aided to create database.
 
-![Database design](https://imgur.com/a/gTf9v)
+![Database design](https://i.imgur.com/qEbMVQD.png)
 
 ## Database Tables
 Total 5 database tables were created to gather and structure all necessary information.
