@@ -23,6 +23,8 @@ The system would retrieve design patterns parameters from semantic Mediawiki
 # System Components
 This system is a combination of different components where each component serving a specific function, system components could be processes, software, hardware, or any other part that helps to built different features of this system. Below is the high level details of different components:
 
+![System components](https://imgur.com/a/JAUdf)
+
 **Data**
 Data could be any information or input into a system, it also represents the output and the results given by the system after performing different processes on the data being input to the system.
 
@@ -68,6 +70,8 @@ TextRazor is the natural language processing API. It used in this thesis to perf
 # Database Design
 
 Relational database design was created beforehand that also refers or support to create a relational data model that ascertain the data would be stored in the database and define the relationships among different data/database segments. Later this model was used to create data definition language (DDL), it also provided all the logical and physical design choices and storage parameters those aided to create database.
+
+![Database design](https://imgur.com/a/gTf9v)
 
 ## Database Tables
 Total 5 database tables were created to gather and structure all necessary information.
