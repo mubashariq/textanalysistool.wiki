@@ -1,4 +1,4 @@
-This Wiki is a part of completing Master thesis that is describing an overall detail of the software tool that was built to analyze research papers. In order to perform text analysis web application was developed that includes different components to perform certain tasks and to fulfill the required system needs like integration of different tools and technology stack, 3rd party services, database design etc.
+This Wiki is a part of [completing Master thesis](http://idlab.tlu.ee/patterns/index.php/Thesis_Resources) that is describing an overall detail of the software tool that was built to analyze research papers. In order to perform text analysis web application was developed that includes different components to perform certain tasks and to fulfill the required system needs like integration of different tools and technology stack, 3rd party services, database design etc.
 
 # Assumptions and Dependencies
 The following list of assumptions and dependencies were identified for this tool:
